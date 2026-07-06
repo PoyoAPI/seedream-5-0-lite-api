@@ -9,7 +9,7 @@ Focused server-side examples for building Seedream 5.0 Lite image generation and
 
 Seedream 5.0 Lite is useful for fast image drafts, product visuals, creative edits, and multimodal visual workflows where iteration speed matters.
 
-[Model Page](https://poyo.ai/models/seedream-5-0-lite-api) | [Docs](https://docs.poyo.ai/api-manual/image-series/seedream-5-0-lite) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/seedream-5-0-lite-api) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/image-series/seedream-5-0-lite) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
